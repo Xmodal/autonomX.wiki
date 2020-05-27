@@ -5,5 +5,5 @@ Here is our Definition of Done:
 - The code must be **committed in the dev branch**
 - The feature must be **implemented** in the user interface, and the operations under the hood must be implemented as well
 - The Product Owner must approve that the **Acceptance criteria are met**
-- Another developer must approve a **Pull request**
+- Another developer must approve a **Pull request** for large change sets, such as user stories
 - The code must **build on macOS 10.15, Windows 10 and Ubuntu GNU/Linux 20.04**
