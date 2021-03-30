@@ -12,3 +12,5 @@ The code that developers want to contribute to the dev branch should be implemen
 Every new feature or bug report should be associated with a ticket. Mention the item number in the commit message.
 
 The release manager is responsible for creating the git tags, and building the tarballs for the source code. Only a release manager should merge into the master branch, when it's time for a release. Create a PR from the dev branch to the master branch to create a release, and then create a git tag.
+
+Here is a video about git rebase: https://www.youtube.com/watch?v=BYaVOLM_L4w&t=1s
