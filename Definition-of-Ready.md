@@ -11,3 +11,4 @@ Here are the attributes of a user story for us to consider it Ready to be implem
 ## Notes
 - spikes and bugs are 0 points
 - spikes are investigations for which there is some unknown.
+- items that are not ready have the "to groom" label.
