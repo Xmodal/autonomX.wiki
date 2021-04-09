@@ -1,1 +1,1 @@
-Welcome to the dynamiclight wiki!
+Welcome to the wiki for this software!
