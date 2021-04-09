@@ -14,6 +14,8 @@ Here is a tutorial about creating custom QML types from C++: https://doc.qt.io/q
 
 Côté C++, peut-être lire la page sur les threads, aussi: https://doc.qt.io/qt-5/thread-basics.html
 
+Here is a good free PDF about Qt: https://qmlbook.github.io/
+
 ## State saving
 
 Pour la sauvegarde des données, peut-être que LocalStorage serait bien, ou JSON: https://doc.qt.io/qt-5/topics-data-storage.html
