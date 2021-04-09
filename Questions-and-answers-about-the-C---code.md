@@ -1,0 +1,1 @@
+- Will we need to create a generator Facade for each generator type?
