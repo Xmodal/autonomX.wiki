@@ -1,6 +1,6 @@
 # Adding a New Generator **Type**
 ### Below are instructions for adding a new generator **type** (subclass extended from Generator class)
-These instructions cover the steps needed for the **implementation** of the extended subclass generators. For instructions on writing the actual new generator subclass itself, see Writing New Generator Subclass
+These instructions cover the steps needed for the **implementation** of the extended subclass generators. For instructions on writing the actual new generator subclass itself, see [Writing New Generator Subclass](https://github.com/Xmodal/autonomX/wiki/Writing-New-Generator-Subclass#instructions-for-writing-a-new-generator-subclass)
 
 NOTE: This only needs to be done once, before compiling, for every new **type** of Generator (subclass) that is added
 
