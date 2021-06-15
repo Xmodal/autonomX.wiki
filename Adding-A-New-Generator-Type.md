@@ -1,7 +1,8 @@
 # Adding a New Generator **Type**
-### Blow are instructions for adding a new generator **type** (subclass extended from Generator class)
-### These instructions cover the steps needed for the **implementation** of the extended subclass generators
-### For instructions on writing the actual new generator subclass itself, see Writing New Generator Subclass
+### Below are instructions for adding a new generator **type** (subclass extended from Generator class)
+These instructions cover the steps needed for the **implementation** of the extended subclass generators
+For instructions on writing the actual new generator subclass itself, see Writing New Generator Subclass
+
 NOTE: This only needs to be done once, before compiling, for every new **type** of Generator (subclass) that is added
 
 * the subclass has to be included (#include "Subclass.h") header of main.cpp AND in AppModel.cpp;
