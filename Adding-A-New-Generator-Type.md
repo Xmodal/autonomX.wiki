@@ -13,6 +13,7 @@ NOTE: This only needs to be done once, before compiling, for every new **type** 
 * in main.cpp, there needs to be a call to qmlRegisterUncreatableType with the generator class specified as a template argument; 
 * > Look for comment "//// Register All Generator Types to QML Engine Here ////
 * > see the preexisting calls for a reference - simply substitute in the type / name of new generator where appropriate; 
+* in AppModel, the new generator type needs to call its constructor using the same format as the other generators listed below the comment “/// Add New Generator Type Here ////”
 * Exposing enums
 * > (if not using enums to define generator properties, this section can be skipped / removed from the meta.json file)
 * > there are a number of things to consider when exposing enums that are used both in the back-end of the generator subclass and the GUI:
