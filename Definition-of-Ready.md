@@ -5,10 +5,11 @@ Here are the attributes of a user story for us to consider it Ready to be implem
 - Have a **title** (starting with an action verb)
 - Provide a **user story** (describing which user it's for, and why there is value to this story)
 - Provide a **list of acceptance criteria** (each criteria must be measurable)
-- Optionally provide a wireframe.
+- Ideally provide a wireframe or mockup.
 - It should be **story-pointed**.
 
 ## Notes
 - spikes and bugs are 0 points
+- spike should be time-boxed to given duration (in hours or days)
 - spikes are investigations for which there is some unknown.
 - items that are not ready have the "to groom" label.
