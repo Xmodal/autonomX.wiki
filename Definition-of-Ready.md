@@ -10,6 +10,6 @@ Here are the attributes of a user story for us to consider it Ready to be implem
 
 ## Notes
 - spikes and bugs are 0 points
-- spike should be time-boxed to given duration (in hours or days)
+- spike should be time-boxed to given duration (in hours or days) Once the spike is done, we should create some other ticket(s).
 - spikes are investigations for which there is some unknown.
 - items that are not ready have the "to groom" label.
